@@ -17,7 +17,7 @@ Building **agentic systems** and the **backend infrastructure** underneath them.
 | Project | Overview | Stack |
 | :--- | :--- | :--- |
 | [**Heimdall**](https://github.com/prathameshk421/Heimdall) | Automated PR verification & merge gate running red-first tests in rootless Podman sandboxes | `Go` `Podman` `PostgreSQL` |
-| [**LoadLine**](https://github.com/aarush323/LoadLine) | Capacity agent that runs `k6` load tests in Docker, patches bottlenecks, and opens PRs only if metrics improve | `Python` `Pydantic AI` `k6` `Docker` |
+| [**Arcus**](https://github.com/aarush323/arcus) | Inline zero-trust broker for AI agent `MCP` tool calls that validates `Ed25519`-signed policy, scans replies offline on CPU with `ONNX Runtime`, and records `SHA-256` hash-chained audit decisions | `Go` `ONNX` `MCP` `Docker` |
 | [**HoH**](https://github.com/aarush323/HoH) | Pre-delinquency engine combining a `LightGBM + GRU` ensemble (`SHAP`) with a `LangGraph` compliance/routing chain and HITL voice agent over `Kafka` | `Python` `LangGraph` `Kafka` `PostgreSQL` `Redis` `Cassandra` |
 | [**Foresight**](https://github.com/aarush323/Foresight) | Multi-agent predictive fleet maintenance & root-cause analysis over real-time telemetry | `Python` `LangGraph` `FastAPI` |
 
@@ -25,6 +25,7 @@ Building **agentic systems** and the **backend infrastructure** underneath them.
 
 | Competition | Result | Work |
 | :--- | :--- | :--- |
+| **Techfest IIT Bombay × Zscaler ZeroTrust AI '26** | **Winner** (₹3L) | Built [**Arcus**](https://github.com/aarush323/arcus), an inline zero-trust MCP broker in Go with offline CPU ONNX detection (**100%** block rate on Bronze Sentinel, **95.9%** on AgentDojo) and a tamper-evident SHA-256 audit chain |
 | **Lexsi Hackathon** | **Top 10%** (Top 35 / ~400) | Post-trained `tiny-aya-global` (3.35B) for frugal multi-turn SQLite tool-calling (`frugal-analyst`) |
 | **Amazon ML Challenge '26** | **Rank 677** / ~24,000 | Fine-tuned multilingual entity resolution pipeline (**0.984 F0.5** across 1.7M × 10M records) |
 | **Barclays Hack-O-Hire '26** | **Top 10 National Finalist** | Built [**HoH**](https://github.com/aarush323/HoH), a streaming pre-delinquency intervention engine with compliance hard-stops and a voice agent |
